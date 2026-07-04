@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>官方正版游戏下载站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:系统字体}
+body{background:#121212;color:#fff;text-align:center;padding:80px 20px;}
+.title{font-size:26px;margin-bottom:15px;color:#00ccff;}
+.tip-safe{color:#99ff99;font-size:15px;margin-bottom:40px;line-height:1.6}
+.download-btn{
+    display:block;
+    width:100%;
+    padding:18px 0;
+    background:#007bff;
+    color:#fff;
+    text-decoration:none;
+    font-size:20px;
+    border-radius:14px;
+    margin:12px 0;
+}
+.download-btn:active{background:#005fcc;}
+.warn{margin-top:35px;color:#ff7777;font-size:14px;line-height:1.7}
+</style>
+</head>
+<body>
+    <h1 class="title">游戏官方正版下载</h1>
+    <p class="tip-safe">本站唯一官方渠道，无第三方网盘，杜绝盗版病毒安装包</p>
+
+    <!-- 后面拿到APK链接再替换这里 -->
+    <a class="download-btn" href="这里替换你的APK直链" download="官方正版游戏.apk">
+        点击下载安卓正版游戏
+    </a>
+
+    <p class="warn">下载安装提示：
+    <br>1.下载完成打开APK文件
+    <br>2.手机设置开启「允许安装未知应用」
+    <br>3.安装结束桌面自动生成游戏图标
+    </p>
+</body>
+</html>
